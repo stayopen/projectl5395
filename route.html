@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the interactive route map for Project 5395, showing water transport infrastructure from the Columbia River to Los Angeles and Las Vegas.">
+  <meta name="keywords" content="route map, water infrastructure, US-5, US-395, interactive map">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Project 5395 Route Map">
+  <meta property="og:description" content="Interactive map showing the proposed water transport route from Columbia River to California and Nevada.">
+  <meta property="og:type" content="website">
+
+  <title>Route & Infrastructure - Project 5395</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin="anonymous"/>
+</head>
+<body>
+  <!-- Skip Navigation Link -->
+  <a href="#main-content" class="skip-nav">Skip to main content</a>
+
+  <!-- Header and Navigation -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">Project 5395</a>
+      <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        ☰
+      </button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="route.html" class="active" aria-current="page">Route & Infrastructure</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 1rem;">
+      <div class="container">
+        <h1>Route & Infrastructure</h1>
+        <p>Explore the proposed water transport route from the Columbia River to California and Nevada</p>
+      </div>
+    </section>
+
+    <!-- Interactive Map Section -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">Interactive Route Map</h2>
+        <p class="text-center" style="max-width: 800px; margin: 0 auto var(--spacing-md);">
+          The map below shows the proposed route from The Dalles Dam on the Columbia River through the
+          US-5 and US-395 highway corridors to Los Angeles and Las Vegas. Click on markers for more information
+          about each location.
+        </p>
+
+        <!-- Map Container -->
+        <div id="map" role="application" aria-label="Interactive map showing Project 5395 route"></div>
+
+        <!-- Map Legend -->
+        <div style="margin-top: var(--spacing-md); padding: var(--spacing-md); background-color: var(--neutral-light-gray); border-radius: 8px;">
+          <h3>Map Legend</h3>
+          <ul style="list-style: none; margin-left: 0;">
+            <li style="margin-bottom: var(--spacing-xs);">
+              <span style="color: var(--primary-dark); font-weight: bold;">●</span> Source: The Dalles Dam, Columbia River
+            </li>
+            <li style="margin-bottom: var(--spacing-xs);">
+              <span style="color: var(--accent-orange); font-weight: bold;">●</span> Destination Cities: Los Angeles, Las Vegas
+            </li>
+            <li style="margin-bottom: var(--spacing-xs);">
+              <span style="color: var(--primary-light); font-weight: bold;">●</span> Major Waypoints
+            </li>
+            <li style="margin-bottom: var(--spacing-xs);">
+              <span style="color: var(--primary-medium); font-weight: bold;">━━</span> Proposed Route Corridors
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Route Details -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">Route Segments</h2>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>Segment 1: Oregon to Northern California</h3>
+            <p><strong>Route:</strong> The Dalles, OR → Sacramento, CA</p>
+            <p><strong>Corridor:</strong> US Route 5 (Interstate 5)</p>
+            <p><strong>Distance:</strong> Approximately 580 miles</p>
+            <p>The route begins at The Dalles Dam on the Columbia River and follows the I-5 corridor south through Oregon into Northern California.</p>
+          </div>
+
+          <div class="feature-card">
+            <h3>Segment 2: Central California to Los Angeles</h3>
+            <p><strong>Route:</strong> Sacramento, CA → Los Angeles, CA</p>
+            <p><strong>Corridor:</strong> US Route 5 (Interstate 5)</p>
+            <p><strong>Distance:</strong> Approximately 385 miles</p>
+            <p>Continuing south along I-5 through the Central Valley to the Los Angeles metropolitan area.</p>
+          </div>
+
+          <div class="feature-card">
+            <h3>Segment 3: Eastern California to Las Vegas</h3>
+            <p><strong>Route:</strong> Bishop, CA → Las Vegas, NV</p>
+            <p><strong>Corridor:</strong> US Route 395</p>
+            <p><strong>Distance:</strong> Approximately 265 miles</p>
+            <p>An eastern corridor following US-395 through the Sierra Nevada region to Las Vegas, Nevada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infrastructure Types -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">Infrastructure Methods</h2>
+        <p class="text-center" style="max-width: 800px; margin: 0 auto var(--spacing-md);">
+          The project would utilize a combination of infrastructure types based on geographical,
+          environmental, and engineering considerations for each segment.
+        </p>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🌊</div>
+            <h3>Open Canals</h3>
+            <p>
+              Traditional open-channel water transport systems, similar to existing California aqueducts.
+              Suitable for flat terrain with minimal evaporation concerns.
+            </p>
+            <h4>Advantages:</h4>
+            <ul>
+              <li>Lower construction costs in suitable areas</li>
+              <li>Easier maintenance and inspection</li>
+              <li>Proven technology with long track record</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🏛️</div>
+            <h3>Enclosed Aqueducts</h3>
+            <p>
+              Covered or partially enclosed water channels that reduce evaporation while allowing
+              gravity-fed transport over long distances.
+            </p>
+            <h4>Advantages:</h4>
+            <ul>
+              <li>Reduced water loss from evaporation</li>
+              <li>Protection from contamination</li>
+              <li>Lower energy requirements (gravity-fed)</li>
+            </ul>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🔧</div>
+            <h3>Underground Pipelines</h3>
+            <p>
+              Subsurface pipeline systems that minimize surface impact and integrate with existing
+              infrastructure along highway corridors.
+            </p>
+            <h4>Advantages:</h4>
+            <ul>
+              <li>Minimal environmental surface impact</li>
+              <li>Reduced evaporation losses</li>
+              <li>Integration with highway infrastructure</li>
+              <li>Protection from weather and contamination</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Considerations -->
+    <section>
+      <div class="container">
+        <h2 class="section-title">Engineering Considerations</h2>
+
+        <h3>Elevation and Topography</h3>
+        <p>
+          The route must navigate significant elevation changes from the Columbia River (approximately 160 feet)
+          to mountain passes in the Sierra Nevada (over 5,000 feet) and down to Southern California and Nevada.
+          This requires careful engineering for pump stations, tunnels, and gravity-fed segments.
+        </p>
+
+        <h3>Capacity and Flow</h3>
+        <p>
+          Infrastructure sizing would be determined based on projected water demand, delivery schedules,
+          and system redundancy requirements. Multiple parallel systems may be employed for reliability
+          and maintenance flexibility.
+        </p>
+
+        <h3>Environmental Integration</h3>
+        <p>
+          The project would be designed to minimize environmental impact through careful route selection,
+          wildlife crossings, habitat preservation, and integration with existing transportation corridors.
+        </p>
+
+        <h3>Seismic Considerations</h3>
+        <p>
+          Given the seismically active regions along the route, infrastructure would be designed to meet
+          stringent earthquake safety standards with appropriate flexibility, redundancy, and emergency
+          shutdown systems.
+        </p>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section>
+      <div class="container text-center">
+        <h2>Learn More</h2>
+        <p style="max-width: 600px; margin: 0 auto var(--spacing-md);">
+          Have questions about the route or infrastructure? Check our FAQ for more information.
+        </p>
+        <a href="faq.html" class="button">View Frequently Asked Questions</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Project 5395</h4>
+        <p>A national water infrastructure proposal addressing drought challenges in the southwestern United States.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About the Project</a>
+        <a href="route.html">Route & Infrastructure</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="footer-section">
+        <h4>Information</h4>
+        <p>This is a conceptual infrastructure proposal.</p>
+        <p>Project status: Planning phase</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Project 5395. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Leaflet JavaScript -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin="anonymous"></script>
+
+  <!-- Map JavaScript -->
+  <script src="js/map.js"></script>
+
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

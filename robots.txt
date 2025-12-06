@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Disallow documentation and configuration files
+Disallow: /README.md
+Disallow: /requirements.md
+Disallow: /draft_requirements.md
+Disallow: /CLAUDE.md
+Disallow: /_config.yml
+
+# Sitemap location
+Sitemap: https://YOUR-USERNAME.github.io/project5395/sitemap.xml

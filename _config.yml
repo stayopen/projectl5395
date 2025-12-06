@@ -1,0 +1,15 @@
+title: Project 5395
+description: A National Water Infrastructure Proposal
+baseurl: ""
+url: ""
+
+# Build settings
+markdown: kramdown
+theme: null
+
+# Exclude files from processing
+exclude:
+  - README.md
+  - draft_requirements.md
+  - requirements.md
+  - CLAUDE.md
